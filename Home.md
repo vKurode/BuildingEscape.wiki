@@ -1,2 +1,3 @@
 Welcome to the BuildingEscape wiki!
 
+This is a project from Section 4 of the UE4 and C++ course, in it we learn how to build a game in which the objective is to escape from a place, for that we will use some mechanics such as a weight that we will use as a lock, and some objects scattered around the scenario as keys, we will place such objects in certain corners of the scenario to open doors and advance through the scenario.
